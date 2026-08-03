@@ -17,6 +17,7 @@ const data = [
   { day: "F", hours: 6 },
   { day: "S", hours: 10 },
   { day: "S", hours: 9 },
+  { day: "X", hours: 90 },
 ];
 
 export default function ActivityCard() {
